@@ -1,0 +1,96 @@
+/* Portada 2026-12: minimalista, campo + toque de cabina. Colores del logo sin cambios. */
+.home { --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--paper); }
+.home .mono { font-family: var(--mono); text-transform: uppercase; letter-spacing: .08em; font-size: .74rem; font-weight: 500; }
+
+.home .site-header { background: rgba(246, 243, 237, .9); }
+.home .brand img { width: 150px; max-height: none; height: auto; }
+.home .main-nav .nav-cta { background: var(--ink); color: #fff; }
+.home .main-nav .nav-cta:hover { background: var(--green-dark); color: #fff; }
+
+/* HERO */
+.hx { position: relative; overflow: hidden; padding: 84px 0 64px; border-bottom: 1px solid var(--line); }
+.hx-field { position: absolute; top: 4%; right: 2%; height: 92%; width: min(46%, 620px); pointer-events: none; }
+.hx-grid line { stroke: var(--green); stroke-width: .6; opacity: .14; }
+.hx-contour path { fill: none; stroke: var(--green); stroke-width: 1; opacity: .26; }
+.hx-pass { fill: none; stroke: var(--red); stroke-width: 1.6; stroke-dasharray: 5 7; opacity: .8;
+  animation: hx-draw 2.4s ease-out .3s both; }
+.hx-dot { fill: var(--red); animation: hx-blink 2.4s ease-in-out 2.4s infinite; }
+@keyframes hx-draw { from { stroke-dashoffset: 400; opacity: 0; } to { stroke-dashoffset: 0; opacity: .8; } }
+@keyframes hx-blink { 50% { opacity: .25; } }
+
+.hx-inner { position: relative; }
+.hx-coords { color: var(--green-dark); margin: 0 0 22px; }
+.hx h1 { font-size: clamp(2.6rem, 5.6vw, 4.9rem); font-weight: 700; line-height: 1.02; letter-spacing: -.035em; max-width: 13ch; margin-bottom: 22px; }
+.hx-lead { font-size: clamp(1.05rem, 1.6vw, 1.2rem); line-height: 1.6; color: var(--ink-soft); max-width: 34rem; margin: 0 0 30px; }
+.hx-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+
+.btn2 { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 50px; padding: 0 20px;
+  border-radius: 12px; font-weight: 700; font-size: 1rem; text-decoration: none; border: 1px solid transparent; cursor: pointer;
+  transition: transform .18s ease, background .18s ease; }
+.btn2:hover { transform: translateY(-2px); }
+.btn2-green { background: var(--green); color: #fff; }
+.btn2-green:hover { background: var(--green-dark); }
+.btn2-line { border-color: rgba(23, 18, 15, .28); color: var(--ink); background: rgba(255, 255, 255, .5); }
+.btn2-dark { background: var(--ink); color: #fff; }
+.btn2-dark:disabled { opacity: .6; cursor: wait; transform: none; }
+
+/* FRANJA DE CLIMA tipo instrumento */
+.wx { display: block; background: var(--ink); color: #e9e4da; text-decoration: none; }
+.wx-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 22px; padding: 13px 0; }
+.wx b { color: #fff; font-weight: 500; }
+.wx-tag { color: #9fc29f; }
+.wx:hover .wx-more { color: #fff; }
+
+/* SERVICIOS + FORMULARIO */
+.hz { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: 56px; padding: 64px 0 72px; align-items: start; }
+.home .label { color: var(--green-dark); margin: 0 0 10px; line-height: 1.4; letter-spacing: .08em; }
+.hfoot-contact { display: flex; flex-wrap: wrap; gap: 6px 16px; text-transform: none; }
+.qf-legal { margin: 12px 0 0; font-size: .82rem; color: var(--ink-soft); }
+.qf-legal a { color: var(--green-dark); }
+.wx.is-off .wx-data { display: none; }
+.svc { list-style: none; margin: 0; padding: 0; border-bottom: 1px solid var(--line); }
+.svc a { display: grid; grid-template-columns: 48px 1fr auto; align-items: center; padding: 20px 4px; border-top: 1px solid var(--line);
+  text-decoration: none; font-size: 1.3rem; font-weight: 600; letter-spacing: -.01em; transition: padding .2s ease, color .2s ease; }
+.svc .n { color: var(--red); font-size: .78rem; }
+.svc .a { color: var(--green); transition: transform .2s ease; }
+.svc a:hover { padding-left: 12px; color: var(--green-dark); }
+.svc a:hover .a { transform: translateX(4px); }
+.hz-note { color: var(--ink-soft); line-height: 1.65; margin: 22px 0 0; max-width: 36rem; }
+
+.qf { position: relative; background: var(--paper-2); border: 1px solid var(--line); border-radius: 18px; padding: 26px; }
+.qf::before { content: ""; position: absolute; left: 26px; top: 0; width: 40px; height: 2px; background: var(--red); }
+.qf h2 { font-size: 1.6rem; letter-spacing: -.02em; margin: 0 0 18px; }
+.qf-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.qf-full { grid-column: 1 / -1; }
+.qf label { display: block; }
+.in { width: 100%; height: 48px; padding: 0 14px; border: 1px solid rgba(23, 18, 15, .18); border-radius: 10px; background: #fff;
+  color: var(--ink); font-size: 1rem; }
+.in:focus { outline: none; border-color: var(--green); box-shadow: 0 0 0 3px rgba(66, 111, 69, .18); }
+select.in { appearance: none; background-image: linear-gradient(45deg, transparent 50%, var(--ink-soft) 50%), linear-gradient(135deg, var(--ink-soft) 50%, transparent 50%);
+  background-position: calc(100% - 18px) 21px, calc(100% - 13px) 21px; background-size: 5px 5px; background-repeat: no-repeat; }
+.qf-send { width: 100%; margin-top: 14px; }
+.qf-status { margin: 8px 0 0; font-size: .92rem; color: var(--green-dark); }
+
+/* PIE */
+.hfoot { border-top: 1px solid var(--line); }
+.hfoot-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; padding: 22px 0 28px; color: var(--ink-soft); }
+.hfoot a { text-decoration: none; }
+.hfoot a:hover { color: var(--ink); }
+
+@media (max-width: 860px) {
+  .hz { grid-template-columns: 1fr; gap: 44px; padding-top: 48px; }
+  .hx-field { width: 100%; right: 0; opacity: .22; }
+  .hx-field .fld-txt { display: none; }
+}
+@media (max-width: 640px) {
+  .home .brand img { width: 120px; }
+  .hx { padding: 52px 0 40px; }
+  .hx-actions .btn2 { flex: 1 1 100%; }
+  .wx-inner { justify-content: flex-start; gap: 8px 16px; font-size: .68rem; }
+  .wx-more { width: 100%; }
+  .svc a { font-size: 1.15rem; padding: 17px 2px; }
+  .qf { padding: 22px 18px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hx-pass, .hx-dot { animation: none; }
+}
