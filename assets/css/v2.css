@@ -1,11 +1,11 @@
 /* Portada 2026-12: minimalista, campo + toque de cabina. Colores del logo sin cambios. */
-.home { --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--paper); }
-.home .mono { font-family: var(--mono); text-transform: uppercase; letter-spacing: .08em; font-size: .74rem; font-weight: 500; }
+.v2 { --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--paper); }
+.v2 .mono { font-family: var(--mono); text-transform: uppercase; letter-spacing: .08em; font-size: .74rem; font-weight: 500; }
 
-.home .site-header { background: rgba(246, 243, 237, .9); }
-.home .brand img { width: 150px; max-height: none; height: auto; }
-.home .main-nav .nav-cta { background: var(--ink); color: #fff; }
-.home .main-nav .nav-cta:hover { background: var(--green-dark); color: #fff; }
+.v2 .site-header { background: rgba(246, 243, 237, .9); }
+.v2 .brand img { width: 150px; max-height: none; height: auto; }
+.v2 .main-nav .nav-cta { background: var(--ink); color: #fff; }
+.v2 .main-nav .nav-cta:hover { background: var(--green-dark); color: #fff; }
 
 /* HERO */
 .hx { position: relative; overflow: hidden; padding: 84px 0 64px; border-bottom: 1px solid var(--line); }
@@ -43,7 +43,7 @@
 
 /* SERVICIOS + FORMULARIO */
 .hz { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: 56px; padding: 64px 0 72px; align-items: start; }
-.home .label { color: var(--green-dark); margin: 0 0 10px; line-height: 1.4; letter-spacing: .08em; }
+.v2 .label { color: var(--green-dark); margin: 0 0 10px; line-height: 1.4; letter-spacing: .08em; }
 .hfoot-contact { display: flex; flex-wrap: wrap; gap: 6px 16px; text-transform: none; }
 .qf-legal { margin: 12px 0 0; font-size: .82rem; color: var(--ink-soft); }
 .qf-legal a { color: var(--green-dark); }
@@ -83,7 +83,7 @@ select.in { appearance: none; background-image: linear-gradient(45deg, transpare
   .hx-field .fld-txt { display: none; }
 }
 @media (max-width: 640px) {
-  .home .brand img { width: 120px; }
+  .v2 .brand img { width: 120px; }
   .hx { padding: 52px 0 40px; }
   .hx-actions .btn2 { flex: 1 1 100%; }
   .wx-inner { justify-content: flex-start; gap: 8px 16px; font-size: .68rem; }
@@ -94,3 +94,60 @@ select.in { appearance: none; background-image: linear-gradient(45deg, transpare
 @media (prefers-reduced-motion: reduce) {
   .hx-pass, .hx-dot { animation: none; }
 }
+
+/* ===== Páginas internas ===== */
+.hx-page { padding: 64px 0 56px; }
+.hx-page h1 { font-size: clamp(2.3rem, 4.4vw, 3.9rem); max-width: 15ch; }
+.hx-page .hx-lead { max-width: 36rem; margin-bottom: 0; }
+.hx-page .hx-actions { margin-top: 28px; }
+.hx-page .hx-field { width: min(38%, 480px); }
+.hx-meta { color: var(--ink-soft); margin: 18px 0 0; }
+
+.v2 .eyebrow { font-family: var(--mono); text-transform: uppercase; letter-spacing: .08em; font-size: .74rem; font-weight: 500; color: var(--green-dark); gap: 0; }
+.v2 .eyebrow::before { content: none; }
+.v2 main h2 { font-size: clamp(1.8rem, 3.2vw, 2.7rem); letter-spacing: -.025em; }
+.v2 .section { padding: 56px 0; }
+.v2 .section-soft { background: transparent; border-block: 1px solid var(--line); }
+.v2 .btn { border-radius: 12px; }
+.v2 .btn-primary { box-shadow: none; }
+
+.v2 .detail-grid { gap: 14px; }
+.v2 .detail-card { min-height: 0; padding: 26px 26px 24px; border-radius: 16px; background: var(--paper-2); }
+.v2 .detail-card::after { top: 24px; right: 24px; bottom: auto; font-family: var(--mono); font-size: .78rem; font-weight: 500; letter-spacing: .08em; color: var(--red); }
+.v2 .detail-card h2, .v2 .detail-card h3 { font-size: 1.55rem; margin: 10px 0 10px; }
+.v2 .detail-card p { max-width: none; }
+.v2 .card-link { display: inline-block; margin-top: 16px; color: var(--green-dark); font-weight: 700; text-decoration: none; }
+.v2 .card-link:hover { text-decoration: underline; }
+
+.v2 .service-detail-aside, .v2 .weather-panel, .v2 .forecast-panel, .v2 .quote-panel, .v2 .contact-card {
+  border-radius: 16px; box-shadow: none; background: var(--paper-2); border: 1px solid var(--line); }
+.v2 .weather-chip { border-radius: 12px; }
+.v2 .weather-chip small, .v2 .contact-label { font-family: var(--mono); text-transform: uppercase; letter-spacing: .08em; font-size: .7rem; }
+.v2 .weather-big { letter-spacing: -.04em; }
+.v2 .input, .v2 .select, .v2 .textarea { border-radius: 10px; }
+.v2 .metrics { border-radius: 16px; background: var(--paper-2); }
+.v2 .contact-card-wa { border-color: rgba(66, 111, 69, .45); }
+.v2 .contact-card-wa .contact-main { color: var(--green-dark); }
+
+.v2 .cta-strip { border-radius: 18px; padding: 34px 36px; gap: 24px; }
+.v2 .cta-strip h2 { font-size: clamp(1.7rem, 3vw, 2.4rem); color: #fff; }
+.cta-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.btn2-ghost { border-color: rgba(255, 255, 255, .35); color: #fff; }
+.btn2-ghost:hover { background: rgba(255, 255, 255, .08); }
+
+@media (max-width: 640px) {
+  .hx-page { padding: 44px 0 40px; }
+  .v2 .cta-strip { padding: 26px 20px; }
+  .cta-actions { margin-top: 20px; }
+  .cta-actions .btn2 { flex: 1 1 100%; }
+}
+.v2 .contact-icon { display: inline-flex; color: var(--ink); line-height: 0; transition: transform .18s ease, color .18s ease; }
+.v2 .contact-card-wa .contact-icon { color: var(--green); }
+.v2 .contact-icon:hover { transform: translateY(-2px); color: var(--green-dark); }
+.v2 .contact-section .contact-grid { margin-top: 0; }
+.v2 .contact-card { position: relative; }
+.v2 .contact-card .contact-main::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.v2 .contact-card:hover { border-color: rgba(66, 111, 69, .45); }
+.v2 .service-detail-layout { grid-template-columns: minmax(0, 1fr); }
+.v2 .service-detail-main { max-width: 46rem; }
+.hfoot-inner > a:first-child { text-decoration: none; }

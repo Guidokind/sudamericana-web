@@ -25,8 +25,9 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261026">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261209">
+  <link rel="stylesheet" href="assets/css/v2.css?v=20261209">
 
   <style>
     .legal-hero {
@@ -119,7 +120,7 @@
     }
   </style>
 </head>
-<body>
+<body class="v2">
   <!-- Google Tag Manager (noscript) -->
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TZTPRRHF"
   height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -136,18 +137,20 @@
       <nav class="main-nav" data-nav aria-label="Navegación principal">
         <a href="servicios.html">Servicios</a>
         <a href="clima.html">Clima</a>
-        
-        <a href="presupuestos.html">Contacto</a>
+        <a href="presupuestos.html" class="nav-cta">Contacto</a>
       </nav>
     </div>
   </header>
 
   <main id="contenido">
-    <section class="site-shell legal-hero reveal">
-      <span class="eyebrow">Información legal</span>
-      <h1>Términos de uso y privacidad.</h1>
-      <p class="lead">Reglas simples para usar el sitio, entender cómo tratamos la información asociada al servicio.</p>
-      <p class="legal-meta">Última actualización: 26 de octubre de 2026.</p>
+    <section class="hx hx-page">
+      <svg class="hx-field" data-field viewBox="0 0 360 420" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false"></svg>
+      <div class="site-shell hx-inner">
+        <p class="mono hx-coords">27°32′S · 60°44′O — Información legal</p>
+        <h1>Términos de uso y privacidad.</h1>
+        <p class="hx-lead">Reglas simples para usar el sitio, entender cómo tratamos la información asociada al servicio.</p>
+        <p class="mono hx-meta">Última actualización: 26 de octubre de 2026.</p>
+      </div>
     </section>
 
     <div class="site-shell legal-layout">
@@ -238,17 +241,21 @@
     </div>
   </main>
 
-  <footer class="site-footer">
-    <div class="site-shell footer-wrap footer-wrap-simple">
-      <div class="footer-social" aria-label="Enlaces">
+  <footer class="hfoot">
+    <div class="site-shell hfoot-inner mono">
+      <a href="https://www.google.com/maps/place/Sudamericana+SRL/@-27.53878,-60.7335558,17z" target="_blank" rel="noopener noreferrer">Ruta 95 km 1024 · Villa Ángela, Chaco ↗</a>
+      <span class="hfoot-contact"><a href="tel:+5493735625303">3735 62-5303</a> <a href="mailto:info@sudamericanasrl.com">info@sudamericanasrl.com</a></span>
+      <span class="footer-social">
         <a href="https://www.instagram.com/sudamericanasrl/" target="_blank" rel="noopener noreferrer">Instagram</a>
         <a href="https://www.linkedin.com/company/sudamericana-srl/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a href="https://www.facebook.com/people/Sudamericana-SRL/61591677384655/" target="_blank" rel="noopener noreferrer">Facebook</a>
-      </div>
-      <small>© <span data-year></span> Sudamericana · Ruta 95 km 1024</small>
+      </span>
+      <span><a href="terminos.html" data-terms-link>Términos y privacidad</a> · © <span data-year></span> Sudamericana</span>
     </div>
   </footer>
 
-  <script src="assets/js/main.js?v=20261026"></script>
+  <script src="assets/js/main.js?v=20261209"></script>
+  <script src="assets/js/field.js?v=20261209"></script>
+  <script src="assets/js/home.js?v=20261209"></script>
 </body>
 </html>

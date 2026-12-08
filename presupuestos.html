@@ -141,15 +141,10 @@
     crossorigin
   >
 
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
-    rel="stylesheet"
-  >
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
-  <link
-    rel="stylesheet"
-    href="assets/css/styles.css?v=20261026"
-  >
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261209">
+  <link rel="stylesheet" href="assets/css/v2.css?v=20261209">
 
   <script type="application/ld+json">
   {
@@ -234,7 +229,7 @@
 
 </head>
 
-<body>
+<body class="v2">
 
   <!-- Google Tag Manager (noscript) -->
   <noscript>
@@ -255,68 +250,32 @@
   </a>
 
   <header class="site-header">
-
     <div class="site-shell nav-wrap">
-
-      <a
-        class="brand"
-        href="index.html"
-        aria-label="Sudamericana Trabajo Aéreo, inicio"
-      >
-        <img
-          src="assets/img/logo-sudamericana.png" width="420" height="221"
-          alt="Sudamericana Trabajo Aéreo"
-        >
+      <a class="brand" href="index.html" aria-label="Sudamericana Trabajo Aéreo, inicio">
+        <img src="assets/img/logo-sudamericana.png" width="420" height="221" alt="Sudamericana Trabajo Aéreo">
       </a>
-
-      <button
-        class="menu-toggle"
-        type="button"
-        data-menu-toggle
-        aria-label="Abrir menú"
-        aria-expanded="false"
-      >
-        ☰
-      </button>
-
-      <nav
-        class="main-nav"
-        data-nav
-        aria-label="Navegación principal"
-      >
+      <button class="menu-toggle" type="button" data-menu-toggle aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <nav class="main-nav" data-nav aria-label="Navegación principal">
         <a href="servicios.html">Servicios</a>
         <a href="clima.html">Clima</a>
-        
-        <a
-          href="presupuestos.html"
-          aria-current="page"
-        >
-          Contacto
-        </a>
+        <a href="presupuestos.html" class="nav-cta" aria-current="page">Contacto</a>
       </nav>
-
     </div>
-
   </header>
 
   <main id="contenido">
 
-    <section class="site-shell page-hero reveal">
-
-      <span class="eyebrow">
-        Contacto
-      </span>
-
-      <h1>
-        Contacto para trabajo aéreo agrícola.
-      </h1>
-
-      <p class="lead">
-        Contactá a Sudamericana en Villa Ángela, Chaco.
-        Completá la información básica y enviá tu solicitud
-        directamente a nuestro equipo.
-      </p>
-
+    <section class="hx hx-page">
+      <svg class="hx-field" data-field viewBox="0 0 360 420" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false"></svg>
+      <div class="site-shell hx-inner">
+        <p class="mono hx-coords">27°32′S · 60°44′O — Contacto</p>
+        <h1>Contacto para trabajo aéreo agrícola.</h1>
+        <p class="hx-lead">Escribinos por WhatsApp o completá el formulario y te respondemos.</p>
+        <div class="hx-actions">
+          <a class="btn2 btn2-green" href="https://wa.me/5493735625303?text=Hola%2C%20quiero%20consultar%20por%20un%20trabajo%20a%C3%A9reo." target="_blank" rel="noopener noreferrer" data-track="whatsapp"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.6-.3Z"/></svg> WhatsApp</a>
+          <a class="btn2 btn2-line" href="mailto:info@sudamericanasrl.com?subject=Consulta%20desde%20la%20web" data-track="mail" title="info@sudamericanasrl.com"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M3 6h18v12H3zM3 7l9 6 9-6"/></svg> Mail</a>
+        </div>
+      </div>
     </section>
 
     <section class="site-shell section quote-layout">
@@ -339,34 +298,6 @@
           inicial. Después se confirman producto, condiciones,
           logística y disponibilidad.
         </p>
-
-        <div
-          class="metrics quote-steps"
-          style="grid-template-columns:1fr; margin-top:30px"
-        >
-
-          <div class="metric">
-            <strong>1. Localidad</strong>
-            <span>
-              Zona donde se realizará el trabajo.
-            </span>
-          </div>
-
-          <div class="metric">
-            <strong>2. Superficie</strong>
-            <span>
-              Hectáreas aproximadas a trabajar.
-            </span>
-          </div>
-
-          <div class="metric">
-            <strong>3. Servicio</strong>
-            <span>
-              Tipo de aplicación o siembra aérea.
-            </span>
-          </div>
-
-        </div>
 
       </div>
 
@@ -519,9 +450,7 @@
         </div>
 
         <p class="form-note">
-          La solicitud se enviará directamente a
-          <strong>info@sudamericanasrl.com</strong>.
-          No se abrirá ninguna aplicación de correo.
+          La solicitud llega directo a nuestro equipo. No se abre ninguna aplicación de correo.
         </p>
 
         <div class="hero-actions">
@@ -553,158 +482,25 @@
 
     </section>
 
-    <section
-      class="site-shell contact-section reveal"
-      aria-labelledby="contacto-titulo"
-    >
-
-      <div class="section-head contact-head">
-
-        <div>
-          <span class="eyebrow">
-            Contacto
-          </span>
-
-          <h2 id="contacto-titulo">
-            Hablemos.
-          </h2>
-        </div>
-
-        <p>
-          Podés escribirnos por email o visitar nuestra ubicación.
-        </p>
-
-      </div>
-
-      <div class="contact-grid">
-
-        <article class="contact-card">
-
-          <span class="contact-label">
-            Dirección
-          </span>
-
-          <a
-            class="contact-main"
-            href="https://www.google.com/maps/place/Sudamericana+SRL/@-27.5474732,-60.7199165,5378m/data=!3m1!1e3!4m6!3m5!1s0x94470775c766fef7:0x91b99a17a91d8e5a!8m2!3d-27.53878!4d-60.7335558!16s%2Fg%2F11gj31j97k?entry=ttu&amp;g_ep=EgoyMDI2MDYyOS4wIKXMDSoASAFQAw%3D%3D"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Ruta 95 km 1024
-          </a>
-
-          <span class="contact-hint">
-            Abrir en Google Maps
-          </span>
-
-        </article>
-
-        <article class="contact-card">
-
-          <span class="contact-label">
-            Email
-          </span>
-
-          <a
-            class="contact-main"
-            href="mailto:info@sudamericanasrl.com"
-          >
-            info@sudamericanasrl.com
-          </a>
-
-          <span class="contact-hint">
-            Escribir por correo
-          </span>
-
-        </article>
-
-      </div>
-
-      <div
-        class="social-strip"
-        aria-label="Redes sociales"
-      >
-
-        <span>
-          Seguinos
-        </span>
-
-        <a
-          href="https://www.instagram.com/sudamericanasrl/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Instagram
-        </a>
-
-        <a
-          href="https://www.linkedin.com/company/sudamericana-srl/?viewAsMember=true"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          LinkedIn
-        </a>
-
-        <a
-          href="https://www.facebook.com/people/Sudamericana-SRL/61591677384655/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Facebook
-        </a>
-
-      </div>
-
-    </section>
-
   </main>
 
-  <footer class="site-footer">
-
-    <div class="site-shell footer-wrap footer-wrap-simple">
-
-      <div
-        class="footer-social"
-        aria-label="Redes sociales"
-      >
-
-        <a
-          href="https://www.instagram.com/sudamericanasrl/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Instagram
-        </a>
-
-        <a
-          href="https://www.linkedin.com/company/sudamericana-srl/?viewAsMember=true"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          LinkedIn
-        </a>
-
-        <a
-          href="https://www.facebook.com/people/Sudamericana-SRL/61591677384655/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Facebook
-        </a>
-
-      </div>
-
-      <small>
-        © <span data-year></span>
-        Sudamericana · Ruta 95 km 1024
-      </small>
-
+  <footer class="hfoot">
+    <div class="site-shell hfoot-inner mono">
+      <a href="https://www.google.com/maps/place/Sudamericana+SRL/@-27.53878,-60.7335558,17z" target="_blank" rel="noopener noreferrer">Ruta 95 km 1024 · Villa Ángela, Chaco ↗</a>
+      <span class="hfoot-contact"><a href="tel:+5493735625303">3735 62-5303</a> <a href="mailto:info@sudamericanasrl.com">info@sudamericanasrl.com</a></span>
+      <span class="footer-social">
+        <a href="https://www.instagram.com/sudamericanasrl/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.linkedin.com/company/sudamericana-srl/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://www.facebook.com/people/Sudamericana-SRL/61591677384655/" target="_blank" rel="noopener noreferrer">Facebook</a>
+      </span>
+      <span><a href="terminos.html" data-terms-link>Términos y privacidad</a> · © <span data-year></span> Sudamericana</span>
     </div>
-
   </footer>
 
-  <script src="assets/js/main.js?v=20261026"></script>
-  <script src="assets/js/quote.js"></script>
+  <script src="assets/js/main.js?v=20261209"></script>
+  <script src="assets/js/field.js?v=20261209"></script>
+  <script src="assets/js/quote.js?v=20261209"></script>
+  <script src="assets/js/home.js?v=20261209"></script>
 
 </body>
 
