@@ -1,6 +1,6 @@
 (() => {
   'use strict';
-  const TERMS_URL = '/terminos.html';
+  const TERMS_URL = '/terminos';
   const menuButton = document.querySelector('[data-menu-toggle]');
   const nav = document.querySelector('[data-nav]');
   if (menuButton && nav) {
